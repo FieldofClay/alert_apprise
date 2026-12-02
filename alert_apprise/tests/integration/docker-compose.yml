@@ -6,7 +6,7 @@ services:
       - splunk-net
 
   splunk:
-    image: splunk/splunk:10.0 #${SPLUNK_VERSION}
+    image: splunk/splunk:${SPLUNK_VERSION:-10.2}
     container_name: splunk
     environment:
       SPLUNK_START_ARGS: --accept-license
