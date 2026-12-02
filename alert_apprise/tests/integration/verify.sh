@@ -24,8 +24,7 @@ while true; do
         echo "=== Webhook Receiver Logs ==="
         docker compose logs webhook-receiver
         echo "=== Splunk Logs (last 50 lines) ==="
-        "
-        echo "docker compose logs --tail=50 splunk
+        docker compose logs --tail=50 splunk
         exit 1
     fi
     

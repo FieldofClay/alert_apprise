@@ -67,6 +67,3 @@ jobs:
         run: |
           cd alert_apprise/tests/integration
           docker compose down -v
-          
-          # Clean up log files
-          rm -rf nginx/webhook_logs/*.log
