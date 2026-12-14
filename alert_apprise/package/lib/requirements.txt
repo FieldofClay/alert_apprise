@@ -1,4 +1,4 @@
 splunktaucclib
 splunk-sdk
 solnlib
-apprise==2.3.0
+apprise==2.4.0
